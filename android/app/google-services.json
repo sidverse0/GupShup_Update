@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1076333876699",
+    "firebase_url": "https://sampark-c44fc-default-rtdb.firebaseio.com",
+    "project_id": "sampark-c44fc",
+    "storage_bucket": "sampark-c44fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076333876699:android:87c689560131e69b8e03fe",
+        "android_client_info": {
+          "package_name": "com.example.sampark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2Lyx-fWf_Xf8FvVp9ti-i0mNN9DUFESw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
